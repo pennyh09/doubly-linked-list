@@ -6,12 +6,23 @@
 #define LINKEDLIST_DOUBLELINKEDNODE_H
 
 template<typename T>
+friend class DoublyLinkedList;
+
+template<typename T>
 class DoublyLinkedNode {
+ friend class DoublyLinkedList<T>;
+
  public:
-  //your methods
+    DoublyLinkedNode(DoublyLinkedNode<T>* next,DoublyLinkedNode<T>* prev, T value ) :
+ next(next),prev(prev),value(value) {};
+
+
+
 
  private:
-  //your members
+DoublyLinkedNode<T>* prev;
+DoublyLinkedNode<T>* next;
+ T value;
 
 };
 

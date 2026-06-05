@@ -8,6 +8,7 @@
 
 class DoublyLinkedListEmptyError : public DoublyLinkedListError {
 
+
 };
 
 
